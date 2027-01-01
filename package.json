@@ -27,12 +27,12 @@
     "@babel/preset-env": "^8.0.7",
     "@babel/register": "^8.0.6",
     "@eslint/js": "^10.0.1",
-    "@rollup/plugin-commonjs": "^29.0.3",
-    "@rollup/plugin-json": "^6.1.0",
-    "@rollup/plugin-node-resolve": "^16.0.3",
+    "@rollup/plugin-commonjs": "^29.1.2",
+    "@rollup/plugin-json": "^6.2.0",
+    "@rollup/plugin-node-resolve": "^16.1.0",
     "eslint": "^10.14.0",
     "globals": "^17.13.0",
-    "rollup": "^4.67.2"
+    "rollup": "^5.2.1"
   },
   "engines": {
     "node": ">=26.0.0"
